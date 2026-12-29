@@ -67,6 +67,7 @@ native GameCube ports that need to talk to GBA emulators via JoyBoot.
 - [Boat of Daphnes](https://github.com/AgitationSkeleton/boat_of_daphnes) - Native PC port of The Legend of Zelda: The Wind Waker. Uses emibios with mGBA for JoyBoot functionality
 - [GBARecompX](https://github.com/james2doyle/gbarecompx) - Static recompilation framework for GBA games
 - [Final Fantasy Tactics Advance Recomp](https://github.com/james2doyle/ffta-recomp) - Native recompilation of Final Fantasy Tactics Advance
+- [Zaza](https://github.com/braheezy/zaza) - Modern GBA emulator written in Zig
 
 Using emibios in your project? Feel free to open a pull request to add it here!
 
